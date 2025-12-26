@@ -1,0 +1,20 @@
+--------Modification du Nom Bic en montre------- 
+Categorie:Accesoire Nom:montre Prix:2000 Quantiter:50
+--------------------------------------------------
+----------------Article ajouter-------------
+Categorie:Nouriture Nom:Riz Prix:600.0 Quantiter:50
+--------------------------------------------------
+----------------Article ajouter-------------
+Categorie:Nouriture Nom:Pain Prix:150.0 Quantiter:200
+----------------------------------------------------------Dimunition 40 de quantiter de l'article Montre------
+Categorie:Accesoire Nom:Montre Prix:2000 Quantiter:10
+--------------------------------------------------
+--------Dimunition 9 de quantiter de l'article Montre------
+Categorie:Accesoire Nom:Montre Prix:2000 Quantiter:0
+--------------------------------------------------
+-------Augmentation -4 du quantiter de l'Montre------
+Categorie:Accesoire Nom:Montre Prix:2000 Quantiter:-4
+--------------------------------------------------
+Modification du Prix 2000 de l'Montre en 3000.0 
+Categorie:Accesoire Nom:Montre Prix:3000.0 Quantiter:-4
+--------------------------------------------------
